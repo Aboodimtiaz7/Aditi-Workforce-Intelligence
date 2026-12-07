@@ -3,18 +3,18 @@
   "capacity": [
     {
       "unit": "US Recruitment",
-      "approved": 56,
-      "active": 49,
+      "approved": 54,
+      "active": 48,
       "servingNotice": 0,
-      "open": 7,
-      "offered": 2,
+      "open": 6,
+      "offered": 1,
       "tbh": 5,
       "longLeave": 0,
       "pip": 0,
-      "bench": 1,
+      "bench": 0,
       "servingNoticePeople": "",
-      "positions": "7 US Technical Recruiter",
-      "offeredPeople": "Darshit Bhat, Shivam Rai",
+      "positions": "6 US Technical Recruiter",
+      "offeredPeople": "Shivam Rai",
       "longLeavePeople": "",
       "pipPeople": ""
     },
@@ -26,13 +26,13 @@
       "open": 2,
       "offered": 0,
       "tbh": 2,
-      "longLeave": 1,
+      "longLeave": 2,
       "pip": 1,
       "bench": 0,
       "servingNoticePeople": "",
       "positions": "2 Technical Recruiter",
       "offeredPeople": "",
-      "longLeavePeople": "Akshara Anant(ML)",
+      "longLeavePeople": "Akshara Anant(ML) Pavithra S (ML)",
       "pipPeople": "Akshara Anant"
     },
     {
@@ -63,30 +63,30 @@
       "active": 74,
       "servingNotice": 0,
       "open": 5,
-      "offered": 1,
-      "tbh": 4,
+      "offered": 2,
+      "tbh": 3,
       "longLeave": 1,
       "pip": 0,
       "bench": 1,
       "servingNoticePeople": "",
       "positions": "1 Desktop Support Executive,1 Payroll Specialist/Sr Specialist, 2 HRMS Administrator (Xpheno), 1 Business Process / Systems Analyst(Xpheno)",
-      "offeredPeople": "Vallesh B",
+      "offeredPeople": "Sangeetha S, Vallesh B",
       "longLeavePeople": "Piyali (ML)",
       "pipPeople": ""
     },
     {
       "unit": "ODC",
-      "approved": 165,
-      "active": 147,
+      "approved": 153,
+      "active": 149,
       "servingNotice": 0,
-      "open": 18,
+      "open": 19,
       "offered": 4,
-      "tbh": 14,
+      "tbh": 15,
       "longLeave": 0,
       "pip": 0,
       "bench": 2,
       "servingNoticePeople": "",
-      "positions": "18 × Billable fixed-term contractor positions",
+      "positions": "19 × Billable fixed-term contractor positions",
       "offeredPeople": "",
       "longLeavePeople": "",
       "pipPeople": ""
@@ -100,11 +100,11 @@
       "q3": 15,
       "q4": 4,
       "ytd": 59,
-      "currentAttrition": 50,
-      "rate": 60,
+      "currentAttrition": 50.212765957446805,
+      "rate": 60.25531914893617,
       "opening": 136,
-      "closing": 100,
-      "average": 118,
+      "closing": 99,
+      "average": 117.5,
       "includedInOverall": true
     },
     {
@@ -144,11 +144,11 @@
       "q3": 9,
       "q4": 4,
       "ytd": 38,
-      "currentAttrition": 59.375,
-      "rate": 71.25,
+      "currentAttrition": 59.84251968503938,
+      "rate": 71.81102362204724,
       "opening": 79,
-      "closing": 49,
-      "average": 64
+      "closing": 48,
+      "average": 63.5
     },
     {
       "unit": "India Recruitment",
@@ -193,14 +193,14 @@
       "unit": "ODC",
       "q1": 8,
       "q2": 7,
-      "q3": 12,
-      "q4": 7,
-      "ytd": 34,
-      "currentAttrition": 23.776223776223777,
-      "rate": 28.531468531468533,
+      "q3": 11,
+      "q4": 6,
+      "ytd": 32,
+      "currentAttrition": 22.22222222222222,
+      "rate": 26.666666666666668,
       "opening": 139,
-      "closing": 147,
-      "average": 143
+      "closing": 149,
+      "average": 144
     }
   ],
   "attritionCohorts": [
@@ -211,11 +211,11 @@
       "q3": 15,
       "q4": 4,
       "ytd": 59,
-      "currentAttrition": 50,
-      "rate": 60,
+      "currentAttrition": 50.212765957446805,
+      "rate": 60.25531914893617,
       "opening": 136,
-      "closing": 100,
-      "average": 118,
+      "closing": 99,
+      "average": 117.5,
       "includedInOverall": true
     },
     {
@@ -225,11 +225,11 @@
       "q3": 9,
       "q4": 3,
       "ytd": 24,
-      "currentAttrition": 16.783216783216783,
-      "rate": 20.13986013986014,
+      "currentAttrition": 16.666666666666664,
+      "rate": 20,
       "opening": 139,
-      "closing": 147,
-      "average": 143,
+      "closing": 149,
+      "average": 144,
       "includedInOverall": false
     },
     {
@@ -253,11 +253,11 @@
       "q3": 1,
       "q4": 1,
       "ytd": 11,
-      "currentAttrition": 12.865497076023392,
-      "rate": 15.438596491228068,
+      "currentAttrition": 12.941176470588237,
+      "rate": 15.529411764705886,
       "opening": 93,
-      "closing": 78,
-      "average": 85.5,
+      "closing": 77,
+      "average": 85,
       "includedInOverall": false
     },
     {
@@ -267,11 +267,11 @@
       "q3": 7,
       "q4": 1,
       "ytd": 11,
-      "currentAttrition": 30.985915492957744,
-      "rate": 37.18309859154929,
+      "currentAttrition": 29.72972972972973,
+      "rate": 35.67567567567568,
       "opening": 34,
-      "closing": 37,
-      "average": 35.5,
+      "closing": 40,
+      "average": 37,
       "includedInOverall": false
     },
     {
@@ -292,11 +292,11 @@
       "unit": "India ToD Contractors",
       "q1": 66,
       "q2": 37,
-      "q3": 63,
-      "q4": 32,
-      "ytd": 198,
-      "currentAttrition": 60.182370820668694,
-      "rate": 72.21884498480243,
+      "q3": 62,
+      "q4": 44,
+      "ytd": 209,
+      "currentAttrition": 63.525835866261396,
+      "rate": 76.23100303951367,
       "opening": 259,
       "closing": 399,
       "average": 329,
@@ -306,239 +306,227 @@
   "contractors": [
     {
       "name": "Standard Chartered",
-      "count": 230,
-      "share": 51.33928571428571
+      "count": 235,
+      "share": 51.53508771929825
     },
     {
       "name": "Amazon",
-      "count": 75,
-      "share": 16.741071428571427
+      "count": 72,
+      "share": 15.789473684210526
     },
     {
       "name": "PayPal",
       "count": 51,
-      "share": 11.383928571428571
+      "share": 11.18421052631579
     },
     {
       "name": "Caterpillar",
-      "count": 28,
-      "share": 6.25
+      "count": 32,
+      "share": 7.017543859649122
     },
     {
       "name": "Microsoft",
       "count": 26,
-      "share": 5.803571428571429
+      "share": 5.701754385964912
     },
     {
       "name": "MasterCard",
       "count": 14,
-      "share": 3.125
+      "share": 3.070175438596491
     },
     {
       "name": "LinkedIn",
-      "count": 9,
-      "share": 2.0089285714285716
+      "count": 11,
+      "share": 2.4122807017543857
     },
     {
       "name": "Salesforce",
       "count": 3,
-      "share": 0.6696428571428571
+      "share": 0.6578947368421052
     },
     {
       "name": "Rubrik",
       "count": 3,
-      "share": 0.6696428571428571
+      "share": 0.6578947368421052
     },
     {
       "name": "PepsiCo",
       "count": 3,
-      "share": 0.6696428571428571
+      "share": 0.6578947368421052
     },
     {
       "name": "Diageo PLC",
-      "count": 3,
-      "share": 0.6696428571428571
+      "count": 4,
+      "share": 0.8771929824561403
     },
     {
       "name": "Q2 Financials",
       "count": 2,
-      "share": 0.4464285714285714
-    },
-    {
-      "name": "Intuit",
-      "count": 1,
-      "share": 0.2232142857142857
+      "share": 0.43859649122807015
     }
   ],
   "clientDeployment": [
     {
-      "indiaTod": 230,
+      "indiaTod": 235,
       "odc": 0,
       "name": "Standard Chartered",
-      "total": 230,
-      "share": 38.655462184873954
+      "total": 235,
+      "share": 38.84297520661157
     },
     {
-      "indiaTod": 75,
+      "indiaTod": 72,
       "odc": 2,
       "name": "Amazon",
-      "total": 77,
-      "share": 12.941176470588237
+      "total": 74,
+      "share": 12.231404958677686
     },
     {
       "indiaTod": 0,
-      "odc": 59,
+      "odc": 61,
       "name": "T-Mobile",
-      "total": 59,
-      "share": 9.915966386554622
+      "total": 61,
+      "share": 10.082644628099173
     },
     {
       "indiaTod": 51,
       "odc": 5,
       "name": "PayPal",
       "total": 56,
-      "share": 9.411764705882353
+      "share": 9.256198347107437
     },
     {
       "indiaTod": 0,
-      "odc": 46,
+      "odc": 47,
       "name": "Wabtec",
-      "total": 46,
-      "share": 7.73109243697479
+      "total": 47,
+      "share": 7.768595041322314
     },
     {
-      "indiaTod": 28,
+      "indiaTod": 32,
       "odc": 8,
       "name": "Caterpillar",
-      "total": 36,
-      "share": 6.050420168067227
+      "total": 40,
+      "share": 6.6115702479338845
     },
     {
       "indiaTod": 26,
       "odc": 1,
       "name": "Microsoft",
       "total": 27,
-      "share": 4.53781512605042
+      "share": 4.462809917355372
     },
     {
       "indiaTod": 14,
       "odc": 0,
       "name": "MasterCard",
       "total": 14,
-      "share": 2.3529411764705883
+      "share": 2.3140495867768593
     },
     {
-      "indiaTod": 9,
+      "indiaTod": 11,
       "odc": 0,
       "name": "LinkedIn",
-      "total": 9,
-      "share": 1.5126050420168067
+      "total": 11,
+      "share": 1.8181818181818181
     },
     {
       "indiaTod": 3,
       "odc": 4,
       "name": "Salesforce",
       "total": 7,
-      "share": 1.1764705882352942
+      "share": 1.1570247933884297
     },
     {
       "indiaTod": 3,
       "odc": 4,
       "name": "Rubrik",
       "total": 7,
-      "share": 1.1764705882352942
+      "share": 1.1570247933884297
     },
     {
       "indiaTod": 0,
       "odc": 6,
       "name": "AI Labs",
       "total": 6,
-      "share": 1.0084033613445378
+      "share": 0.9917355371900827
     },
     {
       "indiaTod": 3,
       "odc": 2,
       "name": "PepsiCo",
       "total": 5,
-      "share": 0.8403361344537815
+      "share": 0.8264462809917356
     },
     {
-      "indiaTod": 3,
+      "indiaTod": 4,
       "odc": 0,
       "name": "Diageo PLC",
-      "total": 3,
-      "share": 0.5042016806722689
-    },
-    {
-      "indiaTod": 0,
-      "odc": 3,
-      "name": "GE Aerospace",
-      "total": 3,
-      "share": 0.5042016806722689
+      "total": 4,
+      "share": 0.6611570247933884
     },
     {
       "indiaTod": 2,
       "odc": 0,
       "name": "Q2 Financials",
       "total": 2,
-      "share": 0.33613445378151263
+      "share": 0.3305785123966942
     },
     {
       "indiaTod": 0,
       "odc": 2,
       "name": "Practice Head",
       "total": 2,
-      "share": 0.33613445378151263
+      "share": 0.3305785123966942
     },
     {
       "indiaTod": 0,
       "odc": 2,
       "name": "Bench",
       "total": 2,
-      "share": 0.33613445378151263
+      "share": 0.3305785123966942
+    },
+    {
+      "indiaTod": 0,
+      "odc": 2,
+      "name": "GE Aerospace",
+      "total": 2,
+      "share": 0.3305785123966942
     },
     {
       "indiaTod": 0,
       "odc": 2,
       "name": "Unassigned",
       "total": 2,
-      "share": 0.33613445378151263
-    },
-    {
-      "indiaTod": 1,
-      "odc": 0,
-      "name": "Intuit",
-      "total": 1,
-      "share": 0.16806722689075632
+      "share": 0.3305785123966942
     },
     {
       "indiaTod": 0,
       "odc": 1,
       "name": "Sales",
       "total": 1,
-      "share": 0.16806722689075632
+      "share": 0.1652892561983471
     }
   ],
   "indiaTodExitClients": [
     {
       "name": "PayPal",
-      "exits": 62
+      "exits": 64
     },
     {
       "name": "Standard Chartered",
-      "exits": 42
+      "exits": 46
     },
     {
       "name": "Amazon",
-      "exits": 36
+      "exits": 38
     },
     {
       "name": "Microsoft",
-      "exits": 27
+      "exits": 28
     },
     {
       "name": "LinkedIn",
-      "exits": 8
+      "exits": 9
     },
     {
       "name": "MasterCard",
@@ -558,7 +546,7 @@
     },
     {
       "name": "Intuit",
-      "exits": 2
+      "exits": 3
     },
     {
       "name": "H&M Group",
@@ -571,7 +559,7 @@
   ],
   "attritionRate": 45,
   "workforceBreakdown": {
-    "desFixedTermContractors": 37,
+    "desFixedTermContractors": 40,
     "odcInternal": 13,
     "odcAiLabs": 15,
     "odcInterns": 4,
@@ -588,34 +576,34 @@
     "odcBillableQ2": 4,
     "odcBillableQ3": 1,
     "odcBillableQ4": 1,
-    "odcBillableAttritionRate": 15.438596491228068,
-    "odcBillableCurrentAttritionRate": 12.865497076023392,
+    "odcBillableAttritionRate": 15.529411764705886,
+    "odcBillableCurrentAttritionRate": 12.941176470588237,
     "odcBillableOpening": 93,
-    "odcBillableClosing": 78,
-    "odcBillableAverage": 85.5,
+    "odcBillableClosing": 77,
+    "odcBillableAverage": 85,
     "odcFtcQ1": 1,
     "odcFtcQ2": 2,
     "odcFtcQ3": 7,
     "odcFtcQ4": 1,
-    "odcFtcAttritionRate": 37.18309859154929,
-    "odcFtcCurrentAttritionRate": 30.985915492957744,
+    "odcFtcAttritionRate": 35.67567567567568,
+    "odcFtcCurrentAttritionRate": 29.72972972972973,
     "odcFtcOpening": 34,
-    "odcFtcClosing": 37,
-    "odcFtcAverage": 35.5,
-    "indiaTodContractorExits": 198,
-    "indiaTodContractorAttritionRate": 72.21884498480243,
-    "indiaTodContractorCurrentAttritionRate": 60.182370820668694,
+    "odcFtcClosing": 40,
+    "odcFtcAverage": 37,
+    "indiaTodContractorExits": 209,
+    "indiaTodContractorAttritionRate": 76.23100303951367,
+    "indiaTodContractorCurrentAttritionRate": 63.525835866261396,
     "indiaTodContractorOpening": 259,
     "indiaTodContractorClosing": 399,
     "indiaTodContractorAverage": 329,
     "indiaTodContractorQ1": 66,
     "indiaTodContractorQ2": 37,
-    "indiaTodContractorQ3": 63,
-    "indiaTodContractorQ4": 32,
-    "sharedInternal": 172,
+    "indiaTodContractorQ3": 62,
+    "indiaTodContractorQ4": 44,
+    "sharedInternal": 171,
     "sharedInterns": 2,
-    "odcFtc": 37,
-    "odcInternalBillable": 78,
+    "odcFtc": 40,
+    "odcInternalBillable": 77,
     "indiaTodContractorJoiners": 278,
     "indiaTodContractorNetMovement": 115
   },
@@ -697,5 +685,5 @@
       "#938274"
     ]
   },
-  "updatedAt": "2026-11-30T11:53:20.794Z"
+  "updatedAt": "2026-12-07T12:55:28.789Z"
 }
