@@ -84,7 +84,7 @@
       "tbh": 15,
       "longLeave": 0,
       "pip": 0,
-      "bench": 2,
+      "bench": 4,
       "servingNoticePeople": "",
       "positions": "19 × Billable fixed-term contractor positions",
       "offeredPeople": "",
@@ -465,6 +465,13 @@
       "share": 0.6611570247933884
     },
     {
+      "indiaTod": 0,
+      "odc": 4,
+      "name": "Bench",
+      "total": 4,
+      "share": 0.6611570247933884
+    },
+    {
       "indiaTod": 2,
       "odc": 0,
       "name": "Q2 Financials",
@@ -481,21 +488,7 @@
     {
       "indiaTod": 0,
       "odc": 2,
-      "name": "Bench",
-      "total": 2,
-      "share": 0.3305785123966942
-    },
-    {
-      "indiaTod": 0,
-      "odc": 2,
       "name": "GE Aerospace",
-      "total": 2,
-      "share": 0.3305785123966942
-    },
-    {
-      "indiaTod": 0,
-      "odc": 2,
-      "name": "Unassigned",
       "total": 2,
       "share": 0.3305785123966942
     },
@@ -685,5 +678,5 @@
       "#938274"
     ]
   },
-  "updatedAt": "2026-12-07T12:55:28.789Z"
+  "updatedAt": "2026-12-07T12:57:36.433Z"
 }
