@@ -295,11 +295,11 @@
       "q3": 62,
       "q4": 49,
       "ytd": 214,
-      "currentAttrition": 59.943977591036415,
-      "rate": 71.93277310924368,
+      "currentAttrition": 61.406025824964125,
+      "rate": 73.68723098995696,
       "opening": 259,
-      "closing": 455,
-      "average": 357,
+      "closing": 438,
+      "average": 348.5,
       "includedInOverall": false
     }
   ],
@@ -591,11 +591,11 @@
     "odcFtcClosing": 40,
     "odcFtcAverage": 37,
     "indiaTodContractorExits": 214,
-    "indiaTodContractorAttritionRate": 71.93277310924368,
-    "indiaTodContractorCurrentAttritionRate": 59.943977591036415,
+    "indiaTodContractorAttritionRate": 73.68723098995696,
+    "indiaTodContractorCurrentAttritionRate": 61.406025824964125,
     "indiaTodContractorOpening": 259,
-    "indiaTodContractorClosing": 455,
-    "indiaTodContractorAverage": 357,
+    "indiaTodContractorClosing": 438,
+    "indiaTodContractorAverage": 348.5,
     "indiaTodContractorQ1": 66,
     "indiaTodContractorQ2": 37,
     "indiaTodContractorQ3": 62,
@@ -685,5 +685,5 @@
       "#938274"
     ]
   },
-  "updatedAt": "2026-12-14T12:29:18.613Z"
+  "updatedAt": "2026-12-14T12:53:03.509Z"
 }
