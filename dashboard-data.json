@@ -611,7 +611,7 @@
     "title": "Workforce Intelligence",
     "scope": "",
     "snapshotLabel": "Updated Date",
-    "snapshotDate": "7 Dec 2026",
+    "snapshotDate": "14 Dec 2026",
     "organisationKpiLabel": "Organisation HC",
     "organisationKpiCaption": "{internal} internal · {contractors} contractors",
     "capacityKpiLabel": "Internal Capacity",
@@ -685,5 +685,5 @@
       "#938274"
     ]
   },
-  "updatedAt": "2026-12-14T12:24:31.290Z"
+  "updatedAt": "2026-12-14T12:29:18.613Z"
 }
